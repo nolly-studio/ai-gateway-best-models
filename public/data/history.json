@@ -1596,6 +1596,111 @@
         "thinkingmachines/inkling-2-small": 1.3987142857142858,
         "zai/glm-5.3-flash": 8.485128571428572
       }
+    },
+    {
+      "week": "2026-12-10",
+      "from": "2026-12-04",
+      "generatedAt": "2026-12-10T02:44:07.674Z",
+      "href": "/data/weeks/2026-12-10.json",
+      "stats": {
+        "languageModels": 329,
+        "zdrModels": 207,
+        "privacyModels": 207,
+        "deepsecRuns": 63,
+        "aaModels": 70
+      },
+      "picks": {
+        "privacy": {
+          "bangForBuck": "deepseek/deepseek-v4.1-flash-1017",
+          "workhorse": "deepseek/deepseek-v4.1-flash-1017",
+          "cheapRouter": "zai/glm-5.3-flash",
+          "frontier": "google/gemini-4-neon",
+          "rising": "openai/gpt-6.2-sol"
+        },
+        "open": {
+          "bangForBuck": "deepseek/deepseek-v4.1-flash-1017",
+          "workhorse": "deepseek/deepseek-v4.1-flash-1017",
+          "cheapRouter": "zai/glm-5.3-flash",
+          "frontier": "google/gemini-4-neon",
+          "rising": "openai/gpt-6.2-sol"
+        }
+      },
+      "pickMetrics": {
+        "privacy": {
+          "bangForBuck": {
+            "tokensShare": 18.367871428571423,
+            "zdrBlendedPerMillion": 0.11649999999999999,
+            "deepsecBang": 44.13950314947368,
+            "valueScore": 157.66413243408948
+          },
+          "workhorse": {
+            "tokensShare": 18.367871428571423,
+            "zdrBlendedPerMillion": 0.11649999999999999,
+            "deepsecBang": 44.13950314947368,
+            "valueScore": 157.66413243408948
+          },
+          "cheapRouter": {
+            "tokensShare": 9.508714285714285,
+            "zdrBlendedPerMillion": 0.0463,
+            "deepsecBang": 36.3335882377741,
+            "valueScore": 205.37179882752235
+          },
+          "frontier": {
+            "tokensShare": 1.4897571428571428,
+            "zdrBlendedPerMillion": 6,
+            "deepsecBang": null,
+            "valueScore": 0.24829285714285712
+          },
+          "rising": {
+            "tokensShare": 0,
+            "zdrBlendedPerMillion": 4,
+            "deepsecBang": 2.827754176901835,
+            "valueScore": null
+          }
+        },
+        "open": {
+          "bangForBuck": {
+            "tokensShare": 18.367871428571423,
+            "zdrBlendedPerMillion": 0.11649999999999999,
+            "deepsecBang": 44.13950314947368,
+            "valueScore": 157.66413243408948
+          },
+          "workhorse": {
+            "tokensShare": 18.367871428571423,
+            "zdrBlendedPerMillion": 0.11649999999999999,
+            "deepsecBang": 44.13950314947368,
+            "valueScore": 157.66413243408948
+          },
+          "cheapRouter": {
+            "tokensShare": 9.508714285714285,
+            "zdrBlendedPerMillion": 0.0463,
+            "deepsecBang": 36.3335882377741,
+            "valueScore": 205.37179882752235
+          },
+          "frontier": {
+            "tokensShare": 1.4897571428571428,
+            "zdrBlendedPerMillion": null,
+            "deepsecBang": null,
+            "valueScore": 0.24829285714285712
+          },
+          "rising": {
+            "tokensShare": 0,
+            "zdrBlendedPerMillion": null,
+            "deepsecBang": 2.827754176901835,
+            "valueScore": null
+          }
+        }
+      },
+      "tokenShares": {
+        "anthropic/claude-opus-5.5": 7.4127285714285716,
+        "anthropic/claude-sonnet-5.5": 3.9627142857142856,
+        "deepseek/deepseek-v4.1-flash": 3.1151857142857144,
+        "deepseek/deepseek-v4.1-flash-1017": 18.367871428571423,
+        "google/gemini-4-neon": 1.4897571428571428,
+        "moonshotai/kimi-k3": 3.450185714285715,
+        "openai/gpt-6-luna": 5.773242857142857,
+        "zai/glm-5.3-flash": 9.508714285714285
+      }
     }
   ]
 }
